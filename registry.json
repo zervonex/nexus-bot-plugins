@@ -1,9 +1,9 @@
 {
   "registry_version": "2.0.0",
   "generated_at": 1788705153035,
-  "last_updated": 1795619169084,
-  "total_plugins": 180,
-  "required_count": 179,
+  "last_updated": 1795931978500,
+  "total_plugins": 182,
+  "required_count": 181,
   "optional_count": 1,
   "total_lib_files": 82,
   "total_default_files": 1,
@@ -296,6 +296,21 @@
       "sha256": "0ca1f1589939c46d0d8918cddd55c97ca4815423ecf17ce5c0b8ba6848e95917"
     },
     {
+      "id": "audiosticker",
+      "name": "audiosticker",
+      "category": "convertmenu",
+      "description": "Convert animated sticker/video to audio sticker",
+      "commands": [
+        "audiosticker"
+      ],
+      "usage": "Reply to animated sticker or video with .audiosticker | optionally reply with audio attached",
+      "version": "1.0.0",
+      "required": true,
+      "adminOnly": false,
+      "path": "convertmenu/audiosticker.js",
+      "sha256": "614f9d5e65d49d67aa66b1fb4435b124be79c13aec4ce71fd25707265f9406aa"
+    },
+    {
       "id": "convertmenu",
       "name": "convertmenu",
       "category": "convertmenu",
@@ -310,7 +325,22 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/convertmenu.js",
-      "sha256": "e3ef590f7029d3c13e6d6447e12df571b346a67438983a6420b50707700299c7"
+      "sha256": "365b8063ea916de6e574d692f6f3fe2ce9f8f5943e8a198ddcdd1312df27485e"
+    },
+    {
+      "id": "premiumsticker",
+      "name": "premiumsticker",
+      "category": "convertmenu",
+      "description": "Convert image/video to premium sticker",
+      "commands": [
+        "premiumsticker"
+      ],
+      "usage": "Reply to image/video with .premiumsticker",
+      "version": "1.0.0",
+      "required": true,
+      "adminOnly": false,
+      "path": "convertmenu/premiumsticker.js",
+      "sha256": "e5283388a3fa8286842e78b561dadc764df26ccf5065cf06fe3488b3c70fcb6d"
     },
     {
       "id": "smeme",
@@ -325,7 +355,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/smeme.js",
-      "sha256": "b1a3870cdcc01a15d6158f0e60c6ff5b6db08f10925e574ef49befda16780070"
+      "sha256": "b022963bda1011f0edd9ca1b9058e39c6dc971e4835b8534fb0e1fafe4bcb40c"
     },
     {
       "id": "sticker",
@@ -340,7 +370,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/sticker.js",
-      "sha256": "5eded850523a9b23d83f026a3ceaedffbc7ddc2528ee280c24a9f28558e3a880"
+      "sha256": "6794495c66ac424b4034a311f6d3950fd7ea8e36116e30dac3dae51d7e478374"
     },
     {
       "id": "take",
@@ -355,7 +385,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/take.js",
-      "sha256": "0034005b098386c73d37e4b19e83880e39d869fb07367a39c9e0e975572ef7fa"
+      "sha256": "e6523b614490bf5789d12f5564a4887f07ac92696020b5d48104f2e406b3406b"
     },
     {
       "id": "telesticker",
@@ -370,7 +400,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/telesticker.js",
-      "sha256": "ccf7e8647f6999c4513cce4f0001a1920f7a267c25ae154ccbda2382d864064e"
+      "sha256": "d924c8f1238e7e5cd3fc8a4d0b1e27a01a9ea9e2c6cc99432afb77c77866964e"
     },
     {
       "id": "toaudio",
@@ -385,7 +415,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/toaudio.js",
-      "sha256": "92c1c34baf9bf93fd2f08a694f46a57f1ec13367c313199f204be353171b02b6"
+      "sha256": "4397a5c6daa0fd4bdfcc1ad1ced7400c0308d5aa9a3f96c1f39933b16526bdd8"
     },
     {
       "id": "togif",
@@ -400,7 +430,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/togif.js",
-      "sha256": "1521d742ccfcafb5c9d3b354428c345fc78530a263e6c795befa1b3d0cdc4a42"
+      "sha256": "cf2629e6cbe3d246b8514b6a2c20d2bb82f30290794af3c79b5274685709ef93"
     },
     {
       "id": "toimage",
@@ -415,7 +445,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/toimage.js",
-      "sha256": "a15f6390c08da72d824f40c127ea576c238d8b15cb18256adc8eb13595f1fdda"
+      "sha256": "ce0088e204706169f7c5ef4bd9838e357c01b51e2cd191116581b3447ed4cb2f"
     },
     {
       "id": "tomp3",
@@ -430,7 +460,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/tomp3.js",
-      "sha256": "8ef1fb604a49d265563cbf8a202613906856c576fda66a68081108f36c7e0d13"
+      "sha256": "e03df349438bf3547d3af4855c68a6ff89a3aa630b5e5f799709455ec3db026a"
     },
     {
       "id": "tourl",
@@ -445,7 +475,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/tourl.js",
-      "sha256": "a5f602b918a705adc13ebef7fe2feabffd5ae534692d02f153cc409d93236e16"
+      "sha256": "30592ce1c239bd4377ba641b69053cb5ab4199abd3f191f1c21e85ca08ca3212"
     },
     {
       "id": "tovideo",
@@ -460,7 +490,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/tovideo.js",
-      "sha256": "aaa0bba43af6c5ce2f1c763e3a984ee3df7abd525eac8bb4c5640469d616ac6c"
+      "sha256": "291fb49da5246db4565b2ddb213bf1001607ae5c52e4b729e878b3f0bfbc8eac"
     },
     {
       "id": "tovn",
@@ -475,7 +505,7 @@
       "required": true,
       "adminOnly": false,
       "path": "convertmenu/tovn.js",
-      "sha256": "0c2a11badd671ea63f394f2cac3600d51f3cdba5dd4b7c06989532e2c0841306"
+      "sha256": "6c12490deb67fa065d79f08060a8ec1765e05893c19b9c9145ce0bdaaee86502"
     },
     {
       "id": "applemusicdl",
